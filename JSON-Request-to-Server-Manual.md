@@ -1,5 +1,3 @@
-# JSON Request to Server Manual
-
 Once a connection with a client is established, the server can receive string text messages from them in JSON format.
 
 ### To register with the server for the first time:
