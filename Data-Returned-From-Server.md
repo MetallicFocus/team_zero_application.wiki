@@ -16,7 +16,8 @@
 
 ### GETALLCONTACTS request reply
 	{
-		type: "GETALLCONTACTS"
+		type: "REPLY"
+		reply:  GETALLCONTACTS + "SUCCESS" or "FAILURE
 		contacts: [ {username: "user1",
                              email: "email1@example.com",
                              isLoggedIn: true/false,
