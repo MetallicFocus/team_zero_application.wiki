@@ -31,6 +31,17 @@ Once a connection with a client is established, the server can receive string te
 		password:
 	}
 
+### To get a list of all users in the system:
+	{
+		type: "GETALLCONTACTS"
+	}
+
+### To get a list of all users in the system that match the given search query:
+	{
+		type: "SEARCHCONTACTS"
+		search:
+	}
+
 ### To edit profile (specifically, profile picture) details:
 	{
 		type: "EDIT"
