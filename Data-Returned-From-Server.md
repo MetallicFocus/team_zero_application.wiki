@@ -11,6 +11,8 @@
 		sender:  senderUsername
 		recipient: recipientUsername
 		message: "message"
+		timestamp: "dd.MM.yyyy HH:mm:ss"
+
 	}
 
 
