@@ -9,7 +9,7 @@
     * Password contains at least 1 uppercase character
     * Password contains at least 1 lowercase character
     * Password contains at least 1 digit
-    * Password contains at least 1 special character
+    * Password contains at least 1 special character (from the list '@#!?$%^&+')
     * Password must not contain white spaces
     * Password is between 6 and 30 characters
 3) **E-Mail**:
