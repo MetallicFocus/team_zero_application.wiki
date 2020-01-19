@@ -2,33 +2,35 @@ Once a connection with a client is established, the server can receive string te
 
 ### To register with the server for the first time:
 	{
-		type: "REGISTER"
-		username:
-		password:
-		email:
-		picture:
+		type: "REGISTER",
+		username: "",
+		password: "",
+		email: "",
+		picture: "",
+                publicKey: (hexadecimal string),
+
 	}
 
 ### To send a text message to another client with a known username:
 	{
-		type: "TEXT"
-		sender: "fromUsername"
-		recipient: "toUsername"
+		type: "TEXT",
+		sender: "fromUsername",
+		recipient: "toUsername",
 		message: "message"
 	}
 
 ### To unregister and delete client information from the server:
 	{
-		type: "UNREGISTER"
-		username:
-		password:
+		type: "UNREGISTER",
+		username:"",
+		password:""
 	}
 
 ### For a registered client to login to the platform (to log-out, simply request to close connection):
 	{
-		type: "LOGIN"
-		username:
-		password:
+		type: "LOGIN",
+		username:"",
+		password:""
 	}
 
 ### To get a list of all users in the system:
@@ -38,13 +40,14 @@ Once a connection with a client is established, the server can receive string te
 
 ### To get a list of all users in the system that match the given search query:
 	{
-		type: "SEARCHCONTACTS"
-		search:
+		type: "SEARCHCONTACTS",
+		search: ""
 	}
 
-### To edit profile (specifically, profile picture) details:
+### To edit profile (specifically, profile picture or publicKey, as username cannot be changed) details:
 	{
-		type: "EDIT"
-		username:
-		newPicture:
+		type: "EDIT",
+		username:"",
+		newPicture:"",
+                publicKey: (hexadecimal string),
 	}
