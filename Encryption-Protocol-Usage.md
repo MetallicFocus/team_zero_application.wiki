@@ -18,5 +18,5 @@ We will be using a combination of RSA-DH-AES algorithms to implement our end to 
 ## When receiving a message:
 * Retrieve shared secret key associated with the user you have received a message from.
 * If the shared secret key does not exist:
-* * See above section on `**"Before starting a new chat with user X"**`
+* * See above section on **"Before starting a new chat with user X"**
 * Decrypt the message using the **_AES encryption_** algorithm and shared secret key.
