@@ -1,7 +1,7 @@
 We will be using a combination of RSA-DH-AES algorithms to implement our end to end chat messaging protocol.
 
 ### Before registering with the server:
-* Use RSA algorithm to generate your public and private key pair
+* Use **_RSA_** algorithm to generate your public and private key pair
 * Store your private key locally.
 
 ### When registering with the server:
@@ -9,9 +9,14 @@ We will be using a combination of RSA-DH-AES algorithms to implement our end to 
 
 ### Before starting a new chat with user X:
 * Get user X's information from server using GETALLCONTACTS or SEARCHCONTACTS requests. This information will include their public keys.
-* Use Diffie Hellman Key Exchange algorithm to generate a shared secret using the user X's public key and your private key
+* Use **__Diffie-Hellman Key Exchange_** algorithm to generate a shared secret using the user X's public key and your private key
 * Store shared secret associated with user X locally
 
 ### When sending a chat message:
+* Before sending, encrypt the message using the **_AES encryption_** algorithm and shared secret key associated with the user you are sending the message to.
 
 ### When receiving a message:
+* Retrieve shared secret key associated with the user you have received a message from.
+* If the shared secret key does not exist:
+* * See above section on "Before starting a new chat with user X"
+* Decrypt the message using the **_AES encryption_** algorithm and shared secret key.
