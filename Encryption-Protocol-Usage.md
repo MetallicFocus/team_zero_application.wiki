@@ -9,7 +9,7 @@ We will be using a combination of RSA-DH-AES algorithms to implement our end to 
 
 ## Before starting a new chat with user X:
 * Get user X's information from server using GETALLCONTACTS or SEARCHCONTACTS requests. This information will include their public keys.
-* Decode other users public keys, as the server will send them in BASE 64 format
+* Decode other users public keys, as the server will send them in BASE 64 format. Alternatively, you can choose to store it in BASE 64 format like the server, and only decode it before using it.
 * Use **_Diffie-Hellman Key Exchange_** algorithm to generate a shared secret using the user X's public key and your private key
 * Store shared secret associated with user X locally
 
