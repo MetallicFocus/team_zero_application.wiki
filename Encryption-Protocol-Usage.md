@@ -5,10 +5,11 @@ We will be using a combination of RSA-DH-AES algorithms to implement our end to 
 * Store your private key locally.
 
 ## When registering with the server:
-* Send your public key to server in registration information
+* Send your public key in BASE 64 encoding (to shorten it) to server in registration information
 
 ## Before starting a new chat with user X:
 * Get user X's information from server using GETALLCONTACTS or SEARCHCONTACTS requests. This information will include their public keys.
+* Decode other users public keys, as the server will send them in BASE 64 format
 * Use **_Diffie-Hellman Key Exchange_** algorithm to generate a shared secret using the user X's public key and your private key
 * Store shared secret associated with user X locally
 
