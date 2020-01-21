@@ -1,7 +1,7 @@
 We will be using a combination of RSA-DH-AES algorithms to implement our end to end chat messaging protocol.
 
 ## Before registering with the server:
-* Use **_RSA_** algorithm to generate your public and private key pair
+* Use **_RSA_** algorithm (1024 bit) to generate your public and private key pair
 * Store your private key locally.
 
 ## When registering with the server:
