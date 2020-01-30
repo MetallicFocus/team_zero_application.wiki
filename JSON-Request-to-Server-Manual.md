@@ -38,16 +38,19 @@ Once a connection with a client is established, the server can receive string te
 		type: "GETALLCONTACTS"
 	}
 
-### To get a list of all users in the system that match the given search query:
-	{
-		type: "SEARCHCONTACTS",
-		search: ""
-	}
-
 ### To edit profile (specifically, profile picture or publicKey, as username cannot be changed) details:
 	{
 		type: "EDIT",
 		username:"",
 		newPicture:"",
                 publicKey: (hexadecimal string),
+	}
+
+
+### To get a chat message history with a given contact. historyDays determines how many days of history will be retrieved (eg 30 for a month of chat messages)
+	{
+		type: "GETCHATHISTORY",
+		myUsername: "", 
+		theirUsername: "",
+		historyDays: ""
 	}
