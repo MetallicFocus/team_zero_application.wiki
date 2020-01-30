@@ -49,4 +49,19 @@
                              avatar: "" }]
 	}
 
+### GETCHATHISTORY request reply
+	{
+		type: "GETCHATHISTORY", 
+		reply:  GETCHATHISTORY + "SUCCESS" or "FAILURE (+ reason if failure), 
+		messages: [ {sender: "senderUsername",
+                             recipient: "recipientUsername",
+                             message: "msg",
+                             timestamp: "yyyy-MM-dd HH:mm:ss"
+                             },
+                            {sender: "senderUsername",
+                             recipient: "recipientUsername",
+                             message: "msg",
+                             timestamp: "yyyy-MM-dd HH:mm:ss"}]
+	}
+
 
