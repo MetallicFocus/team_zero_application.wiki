@@ -51,7 +51,7 @@
 
 ### GETCHATHISTORY request reply
 	{
-		type: "GETCHATHISTORY", 
+		type: "REPLY", 
 		reply:  GETCHATHISTORY + "SUCCESS" or "FAILURE (+ reason if failure), 
 		messages: [ {sender: "senderUsername",
                              recipient: "recipientUsername",
