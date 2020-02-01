@@ -64,4 +64,13 @@
                              timestamp: "yyyy-MM-dd HH:mm:ss"}]
 	}
 
+### GETPUBLICKEY request reply
+	{
+		type: "REPLY", 
+		reply:  GETPUBLICKEY + "SUCCESS" or "FAILURE (+ reason if failure), 
+		username: "",
+		publicKey: (base 64 string),
+
+	}
+
 
