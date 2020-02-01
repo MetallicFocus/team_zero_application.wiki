@@ -54,3 +54,12 @@ Once a connection with a client is established, the server can receive string te
 		theirUsername: "",
 		historyDays: ""
 	}
+
+
+### To get the public key of another user with a given username
+	{
+		type: "GETPUBLICKEY",
+		username: "", 
+	}
+
+
