@@ -7,7 +7,7 @@ Once a connection with a client is established, the server can receive string te
 		password: "",
 		email: "",
 		picture: "",
-                publicKey: (hexadecimal string),
+		publicKey: (base 64 encoded string),
 
 	}
 
