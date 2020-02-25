@@ -38,6 +38,14 @@ Once a connection with a client is established, the server can receive string te
 		type: "GETALLCONTACTS"
 	}
 
+
+### To search a list of all users in the system for a like term:
+	{
+		type: "SEARCHCONTACTS"
+		search:"query"
+
+	}
+
 ### To edit profile (specifically, profile picture or publicKey, as username cannot be changed) details:
 	{
 		type: "EDIT",
@@ -61,5 +69,47 @@ Once a connection with a client is established, the server can receive string te
 		type: "GETPUBLICKEY",
 		username: "", 
 	}
+
+
+
+### To create a new group chat
+	{
+		type: "CREATEGROUP",
+		username: "", 
+		groupName: "", 
+	}
+
+
+### To request to join a group chat
+	{
+		type: "JOINGROUP",
+		username: "", 
+		groupName: "", 
+	}
+
+
+### To send a text message to a group chat
+	{
+		type: "GROUPTEXT",
+		username: "", 
+		groupName: "",
+		message: "",
+
+	}
+
+
+### To get a list of all groups in the system
+	{
+		type: "GETALLGROUPS",
+	}
+
+
+
+### To search a list of all groups in the system for a like term
+	{
+		type: "GETALLGROUPS",
+		search:"query"
+	}
+
 
 
