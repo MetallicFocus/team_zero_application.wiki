@@ -74,3 +74,29 @@
 	}
 
 
+### GETALLGROUPS request reply
+	{
+		type: "REPLY",
+		reply:  GETALLGROUPS + "SUCCESS" or "FAILURE,
+		groups: [ {groupName: "groupName1",
+                             members: ["username1", "username2", "username3"]                           
+                            }, 
+                             {groupName: "groupName2",
+                             members: ["username3", "username4", "username5"]
+                            } ]
+	}
+
+
+### SEARCHGROUPS request reply
+	{
+		type: "REPLY",
+		reply:  SEARCHGROUPS + "SUCCESS" or "FAILURE,
+		groups: [ {groupName: "groupName1",
+                             members: ["username1", "username2", "username3"]                           
+                            }, 
+                             {groupName: "groupName2",
+                             members: ["username3", "username4", "username5"]
+                            } ]
+	}
+
+
