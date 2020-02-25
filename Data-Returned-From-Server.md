@@ -87,7 +87,7 @@
 	}
 
 
-### SEARCHGROUPS request reply
+### SEARCHGROUPS request reply (DOES NOT WORK YET)
 	{
 		type: "REPLY",
 		reply:  SEARCHGROUPS + "SUCCESS" or "FAILURE,
@@ -99,4 +99,13 @@
                             } ]
 	}
 
+
+### Group text message : (DOES NOT WORK YET)
+	{
+		type: "GROUPTEXT",
+		sender:  senderUsername,
+		groupName: groupName,
+		message: "message",
+		timestamp: "yyyy-MM-dd HH:mm:ss",
+	}
 
