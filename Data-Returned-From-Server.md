@@ -74,7 +74,7 @@
 	}
 
 
-### GETALLGROUPS request reply
+### GETALLGROUPS request reply (Server does not return members yet)
 	{
 		type: "REPLY",
 		reply:  GETALLGROUPS + "SUCCESS" or "FAILURE,
@@ -87,7 +87,7 @@
 	}
 
 
-### SEARCHGROUPS request reply (DOES NOT WORK YET)
+### SEARCHGROUPS request reply (DOES NOT WORK YET - server does not return anything)
 	{
 		type: "REPLY",
 		reply:  SEARCHGROUPS + "SUCCESS" or "FAILURE,
@@ -100,7 +100,7 @@
 	}
 
 
-### Group text message : (DOES NOT WORK YET)
+### Group text message : (DOES NOT WORK YET - server does not return anything)
 	{
 		type: "GROUPTEXT",
 		sender:  senderUsername,
