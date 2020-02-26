@@ -87,7 +87,7 @@
 	}
 
 
-### SEARCHGROUPS request reply (DOES NOT WORK YET - server does not return anything)
+### SEARCHGROUPS request reply (Server does not return members yet)
 	{
 		type: "REPLY",
 		reply:  SEARCHGROUPS + "SUCCESS" or "FAILURE,
