@@ -72,7 +72,7 @@ Once a connection with a client is established, the server can receive string te
 
 
 
-### To create a new group chat
+### To create a new group chat (user will automatically join the group, no need to separately send `JOINGROUP` request)
 	{
 		type: "CREATEGROUP",
 		username: "", 
