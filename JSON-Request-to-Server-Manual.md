@@ -91,7 +91,7 @@ Once a connection with a client is established, the server can receive string te
 ### To send a text message to a group chat
 	{
 		type: "GROUPTEXT",
-		username: "", 
+		sender: "", 
 		groupName: "",
 		message: "",
 
