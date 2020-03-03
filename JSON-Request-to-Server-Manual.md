@@ -107,7 +107,7 @@ Once a connection with a client is established, the server can receive string te
 
 ### To search a list of all groups in the system for a like term
 	{
-		type: "GETALLGROUPS",
+		type: "SEARCHGROUPS",
 		search:"query"
 	}
 
